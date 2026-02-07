@@ -1,0 +1,6 @@
+PyQt6>=6.6.0
+PyQt6-Qt6>=6.6.0
+pdfplumber>=0.10.0
+pypdf>=4.0.0
+pandas>=2.0.0
+Pillow>=10.0.0
